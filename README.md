@@ -4,7 +4,7 @@ Generation and detection of Amplitude Modulation (AM) using SCILAB. This experim
 To generate and detect the amplitude modulation and demodulation using 
 SCILAB and to calculate modulation index of AM. 
 # EQUIPMENTS REQUIRED 
- Computer with i3 Processor 
+ Computer with i3 Processor
  SCI LAB 
 # THEORY: 
 Modulation can be defined as the process by which the characteristics of carrier 
